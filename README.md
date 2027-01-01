@@ -14,7 +14,7 @@ I parsed the raw MATLAB files into two tables: one row per discharge cycle (636 
 - **Target:** state of health = measured capacity ÷ rated capacity (2 Ah).
 - **Features** from the first 1,000 seconds of each discharge: voltage at 200, 500 and 1,000 s, voltage drop from 200 to 1,000 s, temperature rise, and mean temperature.
 - **Avoiding leakage:** I did not use total discharge time as a feature. At constant current, capacity equals current × time, so it would give the answer away.
-- **Testing:** leave-one-battery-out. Each model was trained on three batteries and tested on the fourth, repeated for all four.
+- **Testing:** Each model was trained on three batteries and tested on the fourth, repeated for all four.
 - **Models:** a baseline linear regression using voltage drop alone, linear regression with all features, Random Forest and XGBoost.
 
 ## Results
